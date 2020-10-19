@@ -10,18 +10,35 @@ Integrating the Activemobile Ads SDK into an app is the first step toward displa
 ### Adding dependencies
 
 Add jitpack in your project-level Gradle:
-
-`allprojects {
+```gradle
+allprojects {
     repositories {
         google()
         jcenter()
         maven { url 'https://jitpack.io' }
     }
-}`
+}
+```
+
+Then, add the following dependencies in your app-level Gradle:
+```gradle
+dependencies {
+    implementation 'com.github.activemobilellc:Activemobile-ads-sdk-android:V1.0'
+}
+```
+Synch your project after adding the above dependencies.
+
 ## Usage 
+Below are instructions for different types of ads in your android apps.
 
 ### Image Banner Ads
-
+To display an image banner, place the Banner View in the layout for the Activity or Fragment in which you'd like to display it. The easiest way to do this is to add one to the corresponding XML layout file. See example below:
+```xml
+<com.wizz.sdk.ImageBannerAd
+        android:id="@+id/IBanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+```
 ### Text Banner Ads
 
 ### App Offer-Wall Ads
