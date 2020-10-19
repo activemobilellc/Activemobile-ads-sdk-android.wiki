@@ -39,6 +39,11 @@ To display an image banner, place the Banner View in the layout for the Activity
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
 ```
+On the java side, just initialize the View:
+
+```Java
+ImageBannerAd banner= (ImageBannerAd) findViewById(R.id.IBanner);
+```
 ### Text Banner Ads
 
 ### App Offer-Wall Ads
