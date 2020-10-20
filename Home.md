@@ -61,6 +61,30 @@ TextAd banner= (TextAd) findViewById(R.id.TBanner);
 
 ### App Offer-Wall Ads
 
-### Video Ads
+To display an App Offer-Wall ads, place the View in the layout for the Activity or Fragment in which you'd like to display it. The easiest way to do this is to add one to the corresponding XML layout file. See example below:
+```xml
+<com.wizz.sdk.AppWallAd
+        android:id="@+id/appsBanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+```
+On the java side, just initialize the View:
 
+```Java
+ AppWallAd ad= (AppWallAd) findViewById(R.id.appsBanner);
+```
+
+### Video Ads
+To display video ads, the way to do this is to declare an object of VideoAds class and call runAds() function. See example below:
+
+```Java
+VideoAd ads= new VideoAd(MainActivity.this, getApplicationContext());
+ads.runAd();
+```
 ### Pop-up Ads
+To display pop-up ads, the way to do this is to declare an object of RedirectAds class and call recieveUrl() function. See example below:
+
+```Java
+RedirectAd redirectAd= new RedirectAd(getApplicationContext());
+redirectAd.recieveUrl();
+```
