@@ -46,6 +46,19 @@ ImageBannerAd banner= (ImageBannerAd) findViewById(R.id.IBanner);
 ```
 ### Text Banner Ads
 
+To display an text ad banner, place the Banner View in the layout for the Activity or Fragment in which you'd like to display it. The easiest way to do this is to add one to the corresponding XML layout file. See example below:
+```xml
+<com.wizz.sdk.TextAd
+        android:id="@+id/TBanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+```
+On the java side, just initialize the View:
+
+```Java
+TextAd banner= (TextAd) findViewById(R.id.TBanner);
+```
+
 ### App Offer-Wall Ads
 
 ### Video Ads
